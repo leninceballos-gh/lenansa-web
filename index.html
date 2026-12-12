@@ -177,6 +177,10 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
   content: ""; position: absolute; left: 0; top: 0.66em;
   width: 8px; height: 8px; border-radius: 50%; background: var(--signal);
 }
+.line-more { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.line-more a { font-weight: 600; color: var(--ice); text-decoration-color: var(--signal); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.line-more a:first-child::after { content: " \2192"; }
+.line-more a:last-child::before { content: "\2193  "; }
 .line-sectors { margin: 18px 0 0; color: var(--muted); font-size: 0.95rem; max-width: 38em; }
 
 /* Method */
@@ -374,6 +378,10 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
             <li><span lang="es">Respuestas tomadas de sus propios sistemas, sin esperar un informe</span><span lang="en">Answers drawn from your own systems, with no report to wait for</span></li>
             <li><span lang="es">Puede quedar instalado en su propio servidor</span><span lang="en">Can be installed on your own server</span></li>
           </ul>
+          <p class="line-more">
+            <a href="segundo-cerebro/"><span lang="es">Conozca el segundo cerebro</span><span lang="en">Learn about the second brain</span></a>
+            <a href="segundo-cerebro/Segundo-Cerebro-Lenansa.pdf" download><span lang="es">Descargar presentación (PDF)</span><span lang="en">Download presentation (PDF)</span></a>
+          </p>
         </div>
       </article>
 
